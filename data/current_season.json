@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:43:59.706Z",
+  "generatedAt": "2026-12-08T23:52:27.772Z",
   "sourceLeagueId": "1388349774029164544",
   "season": {
     "season": "2026",
@@ -14,15 +14,15 @@
         "teamName": "Wet with Sweat",
         "displayName": "Buzzdilla",
         "avatar": "1d76df4a26b1f854d4fd1347d5529729",
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "ties": 0,
-        "pointsFor": 1555.72,
-        "pointsAgainst": 1418.3,
+        "pointsFor": 1691.42,
+        "pointsAgainst": 1539.06,
         "placement": null,
         "madePlayoffs": true,
         "isChampion": false,
-        "streak": "2L"
+        "streak": "1W"
       },
       {
         "rosterId": 2,
@@ -32,14 +32,14 @@
         "displayName": "kayla12345",
         "avatar": "82aec8e811b839b8ec25d7b458afd57b",
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pointsFor": 1327.28,
-        "pointsAgainst": 1397.28,
+        "pointsFor": 1430.3,
+        "pointsAgainst": 1525.28,
         "placement": null,
         "madePlayoffs": false,
         "isChampion": false,
-        "streak": "3W"
+        "streak": "1L"
       },
       {
         "rosterId": 3,
@@ -48,15 +48,15 @@
         "teamName": "La Muerte Peluda",
         "displayName": "LaMuertePeluda",
         "avatar": "f9dbe8fe67c08503a11b077528bbad64",
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "ties": 0,
-        "pointsFor": 1475.9,
-        "pointsAgainst": 1415.4,
+        "pointsFor": 1586.38,
+        "pointsAgainst": 1522.62,
         "placement": null,
         "madePlayoffs": true,
         "isChampion": false,
-        "streak": "1L"
+        "streak": "1W"
       },
       {
         "rosterId": 4,
@@ -66,14 +66,14 @@
         "displayName": "GeauxGibbs",
         "avatar": "4f4090e5e9c3941414db40a871e3e909",
         "wins": 3,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "pointsFor": 1162.9,
-        "pointsAgainst": 1357.56,
+        "pointsFor": 1270.12,
+        "pointsAgainst": 1468.04,
         "placement": null,
         "madePlayoffs": false,
         "isChampion": false,
-        "streak": "1W"
+        "streak": "1L"
       },
       {
         "rosterId": 5,
@@ -83,14 +83,14 @@
         "displayName": "spena",
         "avatar": "82aec8e811b839b8ec25d7b458afd57b",
         "wins": 4,
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
-        "pointsFor": 1398.06,
-        "pointsAgainst": 1406.8,
+        "pointsFor": 1460.18,
+        "pointsAgainst": 1510.3,
         "placement": null,
         "madePlayoffs": false,
         "isChampion": false,
-        "streak": "1W"
+        "streak": "1L"
       },
       {
         "rosterId": 6,
@@ -99,15 +99,15 @@
         "teamName": "Prestige Worldwide",
         "displayName": "jwilmil",
         "avatar": "530819055c4e3eea7d733dcc9a9119ad",
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 0,
-        "pointsFor": 1411.16,
-        "pointsAgainst": 1407.9,
+        "pointsFor": 1507.32,
+        "pointsAgainst": 1503.38,
         "placement": null,
         "madePlayoffs": true,
         "isChampion": false,
-        "streak": "2W"
+        "streak": "3W"
       },
       {
         "rosterId": 7,
@@ -117,14 +117,14 @@
         "displayName": "SoySauceLife",
         "avatar": "8eb8f8bf999945d523f2c4033f70473e",
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pointsFor": 1228.24,
-        "pointsAgainst": 1351.34,
+        "pointsFor": 1349,
+        "pointsAgainst": 1487.04,
         "placement": null,
         "madePlayoffs": false,
         "isChampion": false,
-        "streak": "2W"
+        "streak": "1L"
       },
       {
         "rosterId": 8,
@@ -134,14 +134,14 @@
         "displayName": "Izzy3608",
         "avatar": "cab70f64437c300da5aaaa59b7df1b20",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "pointsFor": 1371.3,
-        "pointsAgainst": 1332.48,
+        "pointsFor": 1444.04,
+        "pointsAgainst": 1442.44,
         "placement": null,
         "madePlayoffs": true,
         "isChampion": false,
-        "streak": "1L"
+        "streak": "2L"
       },
       {
         "rosterId": 9,
@@ -150,15 +150,15 @@
         "teamName": "Puka n Rally",
         "displayName": "DucksofAFeather",
         "avatar": "15d7cf259bc30eab8f6120f45f652fb6",
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 0,
-        "pointsFor": 1354.32,
-        "pointsAgainst": 1304.98,
+        "pointsFor": 1457.82,
+        "pointsAgainst": 1367.1,
         "placement": null,
         "madePlayoffs": true,
         "isChampion": false,
-        "streak": "2L"
+        "streak": "1W"
       },
       {
         "rosterId": 10,
@@ -168,14 +168,14 @@
         "displayName": "wagner81",
         "avatar": "982a644cd548948fe56c0b7d3ba8d7c6",
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pointsFor": 1440.56,
-        "pointsAgainst": 1333.54,
+        "pointsFor": 1536.04,
+        "pointsAgainst": 1429.7,
         "placement": null,
-        "madePlayoffs": true,
+        "madePlayoffs": false,
         "isChampion": false,
-        "streak": "1W"
+        "streak": "1L"
       },
       {
         "rosterId": 11,
@@ -184,15 +184,15 @@
         "teamName": "Good News Goofs",
         "displayName": "MasMelas",
         "avatar": "15d7cf259bc30eab8f6120f45f652fb6",
-        "wins": 5,
+        "wins": 6,
         "losses": 7,
         "ties": 0,
-        "pointsFor": 1338.36,
-        "pointsAgainst": 1347.98,
+        "pointsFor": 1466.36,
+        "pointsAgainst": 1451,
         "placement": null,
         "madePlayoffs": false,
         "isChampion": false,
-        "streak": "1L"
+        "streak": "1W"
       },
       {
         "rosterId": 12,
@@ -201,15 +201,15 @@
         "teamName": "The Chase Continues",
         "displayName": "ChuckBlazer",
         "avatar": "17481f42709742e8c6c649e195e52dec",
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "ties": 0,
-        "pointsFor": 1409.2,
-        "pointsAgainst": 1399.44,
+        "pointsFor": 1519.16,
+        "pointsAgainst": 1472.18,
         "placement": null,
-        "madePlayoffs": false,
+        "madePlayoffs": true,
         "isChampion": false,
-        "streak": "2L"
+        "streak": "1W"
       }
     ],
     "headToHead": [
@@ -722,13 +722,13 @@
         "rosterA": 1,
         "rosterB": 7,
         "scoreA": 135.7,
-        "scoreB": 119.76
+        "scoreB": 120.76
       },
       {
         "week": 13,
         "rosterA": 2,
         "rosterB": 11,
-        "scoreA": 98.62,
+        "scoreA": 103.02,
         "scoreB": 128
       },
       {
@@ -736,7 +736,7 @@
         "rosterA": 3,
         "rosterB": 4,
         "scoreA": 110.48,
-        "scoreB": 106.06
+        "scoreB": 107.22
       },
       {
         "week": 13,
@@ -749,15 +749,15 @@
         "week": 13,
         "rosterA": 6,
         "rosterB": 10,
-        "scoreA": 92.86,
-        "scoreB": 91.84
+        "scoreA": 96.16,
+        "scoreB": 95.48
       },
       {
         "week": 13,
         "rosterA": 8,
         "rosterB": 12,
-        "scoreA": 70.04,
-        "scoreB": 107.06
+        "scoreA": 72.74,
+        "scoreB": 109.96
       },
       {
         "week": 14,

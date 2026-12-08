@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T02:43:59.805Z",
+  "generatedAt": "2026-12-08T23:52:27.877Z",
   "sourceLeagueId": "1388349774029164544",
   "seasonsCovered": [
     "2022",
@@ -144,27 +144,27 @@
         {
           "season": "2026",
           "teamName": "The Chase Continues",
-          "wins": 6,
+          "wins": 7,
           "losses": 6,
           "ties": 0,
-          "pointsFor": 1409.2,
-          "pointsAgainst": 1399.44,
+          "pointsFor": 1519.16,
+          "pointsAgainst": 1472.18,
           "placement": null,
-          "madePlayoffs": false,
+          "madePlayoffs": true,
           "isChampion": false,
-          "streak": "2L"
+          "streak": "1W"
         }
       ],
       "career": {
-        "wins": 24,
+        "wins": 25,
         "losses": 16,
         "ties": 0,
-        "pointsFor": 4939.06,
-        "pointsAgainst": 4516.4,
+        "pointsFor": 5049.02,
+        "pointsAgainst": 4589.14,
         "championships": 1,
-        "playoffAppearances": 2,
-        "gamesPlayed": 40,
-        "winPct": 0.6
+        "playoffAppearances": 3,
+        "gamesPlayed": 41,
+        "winPct": 0.6098
       },
       "seasonsPlayed": 3,
       "bestSeason": {
@@ -183,32 +183,32 @@
       "worstSeason": {
         "season": "2026",
         "teamName": "The Chase Continues",
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "ties": 0,
-        "pointsFor": 1409.2,
-        "pointsAgainst": 1399.44,
+        "pointsFor": 1519.16,
+        "pointsAgainst": 1472.18,
         "placement": null,
-        "madePlayoffs": false,
+        "madePlayoffs": true,
         "isChampion": false,
-        "streak": "2L"
+        "streak": "1W"
       },
       "mostRecentSeason": {
         "season": "2026",
         "teamName": "The Chase Continues",
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "ties": 0,
-        "pointsFor": 1409.2,
-        "pointsAgainst": 1399.44,
+        "pointsFor": 1519.16,
+        "pointsAgainst": 1472.18,
         "placement": null,
-        "madePlayoffs": false,
+        "madePlayoffs": true,
         "isChampion": false,
-        "streak": "2L"
+        "streak": "1W"
       },
       "currentStreak": {
         "season": "2026",
-        "value": "2L"
+        "value": "1W"
       }
     },
     {
@@ -259,26 +259,26 @@
           "season": "2026",
           "teamName": "Esposa de Muerte Peluda",
           "wins": 6,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "pointsFor": 1327.28,
-          "pointsAgainst": 1397.28,
+          "pointsFor": 1430.3,
+          "pointsAgainst": 1525.28,
           "placement": null,
           "madePlayoffs": false,
           "isChampion": false,
-          "streak": "3W"
+          "streak": "1L"
         }
       ],
       "career": {
         "wins": 25,
-        "losses": 29,
+        "losses": 30,
         "ties": 0,
-        "pointsFor": 6096.1,
-        "pointsAgainst": 5984.2,
+        "pointsFor": 6199.12,
+        "pointsAgainst": 6112.2,
         "championships": 1,
         "playoffAppearances": 2,
-        "gamesPlayed": 54,
-        "winPct": 0.463
+        "gamesPlayed": 55,
+        "winPct": 0.4545
       },
       "seasonsPlayed": 4,
       "bestSeason": {
@@ -311,18 +311,18 @@
         "season": "2026",
         "teamName": "Esposa de Muerte Peluda",
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pointsFor": 1327.28,
-        "pointsAgainst": 1397.28,
+        "pointsFor": 1430.3,
+        "pointsAgainst": 1525.28,
         "placement": null,
         "madePlayoffs": false,
         "isChampion": false,
-        "streak": "3W"
+        "streak": "1L"
       },
       "currentStreak": {
         "season": "2026",
-        "value": "3W"
+        "value": "1L"
       }
     },
     {
@@ -386,26 +386,26 @@
           "season": "2026",
           "teamName": "Captain Kamaraca",
           "wins": 3,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "pointsFor": 1162.9,
-          "pointsAgainst": 1357.56,
+          "pointsFor": 1270.12,
+          "pointsAgainst": 1468.04,
           "placement": null,
           "madePlayoffs": false,
           "isChampion": false,
-          "streak": "1W"
+          "streak": "1L"
         }
       ],
       "career": {
         "wins": 29,
-        "losses": 39,
+        "losses": 40,
         "ties": 0,
-        "pointsFor": 7642.24,
-        "pointsAgainst": 7771.8,
+        "pointsFor": 7749.46,
+        "pointsAgainst": 7882.28,
         "championships": 1,
         "playoffAppearances": 3,
-        "gamesPlayed": 68,
-        "winPct": 0.4265
+        "gamesPlayed": 69,
+        "winPct": 0.4203
       },
       "seasonsPlayed": 5,
       "bestSeason": {
@@ -438,18 +438,18 @@
         "season": "2026",
         "teamName": "Captain Kamaraca",
         "wins": 3,
-        "losses": 9,
+        "losses": 10,
         "ties": 0,
-        "pointsFor": 1162.9,
-        "pointsAgainst": 1357.56,
+        "pointsFor": 1270.12,
+        "pointsAgainst": 1468.04,
         "placement": null,
         "madePlayoffs": false,
         "isChampion": false,
-        "streak": "1W"
+        "streak": "1L"
       },
       "currentStreak": {
         "season": "2026",
-        "value": "1W"
+        "value": "1L"
       }
     },
     {
@@ -512,27 +512,27 @@
         {
           "season": "2026",
           "teamName": "Wet with Sweat",
-          "wins": 6,
+          "wins": 7,
           "losses": 6,
           "ties": 0,
-          "pointsFor": 1555.72,
-          "pointsAgainst": 1418.3,
+          "pointsFor": 1691.42,
+          "pointsAgainst": 1539.06,
           "placement": null,
           "madePlayoffs": true,
           "isChampion": false,
-          "streak": "2L"
+          "streak": "1W"
         }
       ],
       "career": {
-        "wins": 50,
+        "wins": 51,
         "losses": 18,
         "ties": 0,
-        "pointsFor": 8363.52,
-        "pointsAgainst": 7370.76,
+        "pointsFor": 8499.22,
+        "pointsAgainst": 7491.52,
         "championships": 0,
         "playoffAppearances": 5,
-        "gamesPlayed": 68,
-        "winPct": 0.7353
+        "gamesPlayed": 69,
+        "winPct": 0.7391
       },
       "seasonsPlayed": 5,
       "bestSeason": {
@@ -551,32 +551,32 @@
       "worstSeason": {
         "season": "2026",
         "teamName": "Wet with Sweat",
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "ties": 0,
-        "pointsFor": 1555.72,
-        "pointsAgainst": 1418.3,
+        "pointsFor": 1691.42,
+        "pointsAgainst": 1539.06,
         "placement": null,
         "madePlayoffs": true,
         "isChampion": false,
-        "streak": "2L"
+        "streak": "1W"
       },
       "mostRecentSeason": {
         "season": "2026",
         "teamName": "Wet with Sweat",
-        "wins": 6,
+        "wins": 7,
         "losses": 6,
         "ties": 0,
-        "pointsFor": 1555.72,
-        "pointsAgainst": 1418.3,
+        "pointsFor": 1691.42,
+        "pointsAgainst": 1539.06,
         "placement": null,
         "madePlayoffs": true,
         "isChampion": false,
-        "streak": "2L"
+        "streak": "1W"
       },
       "currentStreak": {
         "season": "2026",
-        "value": "2L"
+        "value": "1W"
       }
     },
     {
@@ -587,71 +587,71 @@
         {
           "season": "2026",
           "teamName": "Prestige Worldwide",
-          "wins": 7,
+          "wins": 8,
           "losses": 5,
           "ties": 0,
-          "pointsFor": 1411.16,
-          "pointsAgainst": 1407.9,
+          "pointsFor": 1507.32,
+          "pointsAgainst": 1503.38,
           "placement": null,
           "madePlayoffs": true,
           "isChampion": false,
-          "streak": "2W"
+          "streak": "3W"
         }
       ],
       "career": {
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 0,
-        "pointsFor": 1411.16,
-        "pointsAgainst": 1407.9,
+        "pointsFor": 1507.32,
+        "pointsAgainst": 1503.38,
         "championships": 0,
         "playoffAppearances": 1,
-        "gamesPlayed": 12,
-        "winPct": 0.5833
+        "gamesPlayed": 13,
+        "winPct": 0.6154
       },
       "seasonsPlayed": 1,
       "bestSeason": {
         "season": "2026",
         "teamName": "Prestige Worldwide",
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 0,
-        "pointsFor": 1411.16,
-        "pointsAgainst": 1407.9,
+        "pointsFor": 1507.32,
+        "pointsAgainst": 1503.38,
         "placement": null,
         "madePlayoffs": true,
         "isChampion": false,
-        "streak": "2W"
+        "streak": "3W"
       },
       "worstSeason": {
         "season": "2026",
         "teamName": "Prestige Worldwide",
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 0,
-        "pointsFor": 1411.16,
-        "pointsAgainst": 1407.9,
+        "pointsFor": 1507.32,
+        "pointsAgainst": 1503.38,
         "placement": null,
         "madePlayoffs": true,
         "isChampion": false,
-        "streak": "2W"
+        "streak": "3W"
       },
       "mostRecentSeason": {
         "season": "2026",
         "teamName": "Prestige Worldwide",
-        "wins": 7,
+        "wins": 8,
         "losses": 5,
         "ties": 0,
-        "pointsFor": 1411.16,
-        "pointsAgainst": 1407.9,
+        "pointsFor": 1507.32,
+        "pointsAgainst": 1503.38,
         "placement": null,
         "madePlayoffs": true,
         "isChampion": false,
-        "streak": "2W"
+        "streak": "3W"
       },
       "currentStreak": {
         "season": "2026",
-        "value": "2W"
+        "value": "3W"
       }
     },
     {
@@ -714,27 +714,27 @@
         {
           "season": "2026",
           "teamName": "La Muerte Peluda",
-          "wins": 9,
+          "wins": 10,
           "losses": 3,
           "ties": 0,
-          "pointsFor": 1475.9,
-          "pointsAgainst": 1415.4,
+          "pointsFor": 1586.38,
+          "pointsAgainst": 1522.62,
           "placement": null,
           "madePlayoffs": true,
           "isChampion": false,
-          "streak": "1L"
+          "streak": "1W"
         }
       ],
       "career": {
-        "wins": 39,
+        "wins": 40,
         "losses": 29,
         "ties": 0,
-        "pointsFor": 8015.02,
-        "pointsAgainst": 7648.66,
+        "pointsFor": 8125.5,
+        "pointsAgainst": 7755.88,
         "championships": 0,
         "playoffAppearances": 3,
-        "gamesPlayed": 68,
-        "winPct": 0.5735
+        "gamesPlayed": 69,
+        "winPct": 0.5797
       },
       "seasonsPlayed": 5,
       "bestSeason": {
@@ -766,19 +766,19 @@
       "mostRecentSeason": {
         "season": "2026",
         "teamName": "La Muerte Peluda",
-        "wins": 9,
+        "wins": 10,
         "losses": 3,
         "ties": 0,
-        "pointsFor": 1475.9,
-        "pointsAgainst": 1415.4,
+        "pointsFor": 1586.38,
+        "pointsAgainst": 1522.62,
         "placement": null,
         "madePlayoffs": true,
         "isChampion": false,
-        "streak": "1L"
+        "streak": "1W"
       },
       "currentStreak": {
         "season": "2026",
-        "value": "1L"
+        "value": "1W"
       }
     },
     {
@@ -802,27 +802,27 @@
         {
           "season": "2026",
           "teamName": "Good News Goofs",
-          "wins": 5,
+          "wins": 6,
           "losses": 7,
           "ties": 0,
-          "pointsFor": 1338.36,
-          "pointsAgainst": 1347.98,
+          "pointsFor": 1466.36,
+          "pointsAgainst": 1451,
           "placement": null,
           "madePlayoffs": false,
           "isChampion": false,
-          "streak": "1L"
+          "streak": "1W"
         }
       ],
       "career": {
-        "wins": 14,
+        "wins": 15,
         "losses": 12,
         "ties": 0,
-        "pointsFor": 2929.64,
-        "pointsAgainst": 2927.08,
+        "pointsFor": 3057.64,
+        "pointsAgainst": 3030.1,
         "championships": 0,
         "playoffAppearances": 1,
-        "gamesPlayed": 26,
-        "winPct": 0.5385
+        "gamesPlayed": 27,
+        "winPct": 0.5556
       },
       "seasonsPlayed": 2,
       "bestSeason": {
@@ -841,32 +841,32 @@
       "worstSeason": {
         "season": "2026",
         "teamName": "Good News Goofs",
-        "wins": 5,
+        "wins": 6,
         "losses": 7,
         "ties": 0,
-        "pointsFor": 1338.36,
-        "pointsAgainst": 1347.98,
+        "pointsFor": 1466.36,
+        "pointsAgainst": 1451,
         "placement": null,
         "madePlayoffs": false,
         "isChampion": false,
-        "streak": "1L"
+        "streak": "1W"
       },
       "mostRecentSeason": {
         "season": "2026",
         "teamName": "Good News Goofs",
-        "wins": 5,
+        "wins": 6,
         "losses": 7,
         "ties": 0,
-        "pointsFor": 1338.36,
-        "pointsAgainst": 1347.98,
+        "pointsFor": 1466.36,
+        "pointsAgainst": 1451,
         "placement": null,
         "madePlayoffs": false,
         "isChampion": false,
-        "streak": "1L"
+        "streak": "1W"
       },
       "currentStreak": {
         "season": "2026",
-        "value": "1L"
+        "value": "1W"
       }
     },
     {
@@ -1142,26 +1142,26 @@
           "season": "2026",
           "teamName": "Wagner’s Warriors",
           "wins": 6,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "pointsFor": 1440.56,
-          "pointsAgainst": 1333.54,
+          "pointsFor": 1536.04,
+          "pointsAgainst": 1429.7,
           "placement": null,
-          "madePlayoffs": true,
+          "madePlayoffs": false,
           "isChampion": false,
-          "streak": "1W"
+          "streak": "1L"
         }
       ],
       "career": {
         "wins": 13,
-        "losses": 13,
+        "losses": 14,
         "ties": 0,
-        "pointsFor": 3002.62,
-        "pointsAgainst": 2974.88,
+        "pointsFor": 3098.1,
+        "pointsAgainst": 3071.04,
         "championships": 0,
-        "playoffAppearances": 1,
-        "gamesPlayed": 26,
-        "winPct": 0.5
+        "playoffAppearances": 0,
+        "gamesPlayed": 27,
+        "winPct": 0.4815
       },
       "seasonsPlayed": 2,
       "bestSeason": {
@@ -1181,31 +1181,31 @@
         "season": "2026",
         "teamName": "Wagner’s Warriors",
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pointsFor": 1440.56,
-        "pointsAgainst": 1333.54,
+        "pointsFor": 1536.04,
+        "pointsAgainst": 1429.7,
         "placement": null,
-        "madePlayoffs": true,
+        "madePlayoffs": false,
         "isChampion": false,
-        "streak": "1W"
+        "streak": "1L"
       },
       "mostRecentSeason": {
         "season": "2026",
         "teamName": "Wagner’s Warriors",
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pointsFor": 1440.56,
-        "pointsAgainst": 1333.54,
+        "pointsFor": 1536.04,
+        "pointsAgainst": 1429.7,
         "placement": null,
-        "madePlayoffs": true,
+        "madePlayoffs": false,
         "isChampion": false,
-        "streak": "1W"
+        "streak": "1L"
       },
       "currentStreak": {
         "season": "2026",
-        "value": "1W"
+        "value": "1L"
       }
     },
     {
@@ -1269,26 +1269,26 @@
           "season": "2026",
           "teamName": "Mcbridesmaids",
           "wins": 7,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
-          "pointsFor": 1371.3,
-          "pointsAgainst": 1332.48,
+          "pointsFor": 1444.04,
+          "pointsAgainst": 1442.44,
           "placement": null,
           "madePlayoffs": true,
           "isChampion": false,
-          "streak": "1L"
+          "streak": "2L"
         }
       ],
       "career": {
         "wins": 33,
-        "losses": 35,
+        "losses": 36,
         "ties": 0,
-        "pointsFor": 7578.22,
-        "pointsAgainst": 7664.74,
+        "pointsFor": 7650.96,
+        "pointsAgainst": 7774.7,
         "championships": 0,
         "playoffAppearances": 3,
-        "gamesPlayed": 68,
-        "winPct": 0.4853
+        "gamesPlayed": 69,
+        "winPct": 0.4783
       },
       "seasonsPlayed": 5,
       "bestSeason": {
@@ -1321,18 +1321,18 @@
         "season": "2026",
         "teamName": "Mcbridesmaids",
         "wins": 7,
-        "losses": 5,
+        "losses": 6,
         "ties": 0,
-        "pointsFor": 1371.3,
-        "pointsAgainst": 1332.48,
+        "pointsFor": 1444.04,
+        "pointsAgainst": 1442.44,
         "placement": null,
         "madePlayoffs": true,
         "isChampion": false,
-        "streak": "1L"
+        "streak": "2L"
       },
       "currentStreak": {
         "season": "2026",
-        "value": "1L"
+        "value": "2L"
       }
     },
     {
@@ -1396,26 +1396,26 @@
           "season": "2026",
           "teamName": "general ruckus",
           "wins": 4,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
-          "pointsFor": 1398.06,
-          "pointsAgainst": 1406.8,
+          "pointsFor": 1460.18,
+          "pointsAgainst": 1510.3,
           "placement": null,
           "madePlayoffs": false,
           "isChampion": false,
-          "streak": "1W"
+          "streak": "1L"
         }
       ],
       "career": {
         "wins": 32,
-        "losses": 36,
+        "losses": 37,
         "ties": 0,
-        "pointsFor": 7834.2,
-        "pointsAgainst": 7905.1,
+        "pointsFor": 7896.32,
+        "pointsAgainst": 8008.6,
         "championships": 0,
         "playoffAppearances": 3,
-        "gamesPlayed": 68,
-        "winPct": 0.4706
+        "gamesPlayed": 69,
+        "winPct": 0.4638
       },
       "seasonsPlayed": 5,
       "bestSeason": {
@@ -1448,18 +1448,18 @@
         "season": "2026",
         "teamName": "general ruckus",
         "wins": 4,
-        "losses": 8,
+        "losses": 9,
         "ties": 0,
-        "pointsFor": 1398.06,
-        "pointsAgainst": 1406.8,
+        "pointsFor": 1460.18,
+        "pointsAgainst": 1510.3,
         "placement": null,
         "madePlayoffs": false,
         "isChampion": false,
-        "streak": "1W"
+        "streak": "1L"
       },
       "currentStreak": {
         "season": "2026",
-        "value": "1W"
+        "value": "1L"
       }
     },
     {
@@ -1523,26 +1523,26 @@
           "season": "2026",
           "teamName": "McConkey Kong",
           "wins": 6,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "pointsFor": 1228.24,
-          "pointsAgainst": 1351.34,
+          "pointsFor": 1349,
+          "pointsAgainst": 1487.04,
           "placement": null,
           "madePlayoffs": false,
           "isChampion": false,
-          "streak": "2W"
+          "streak": "1L"
         }
       ],
       "career": {
         "wins": 30,
-        "losses": 38,
+        "losses": 39,
         "ties": 0,
-        "pointsFor": 7506.18,
-        "pointsAgainst": 7927.02,
+        "pointsFor": 7626.94,
+        "pointsAgainst": 8062.72,
         "championships": 0,
         "playoffAppearances": 0,
-        "gamesPlayed": 68,
-        "winPct": 0.4412
+        "gamesPlayed": 69,
+        "winPct": 0.4348
       },
       "seasonsPlayed": 5,
       "bestSeason": {
@@ -1575,18 +1575,18 @@
         "season": "2026",
         "teamName": "McConkey Kong",
         "wins": 6,
-        "losses": 6,
+        "losses": 7,
         "ties": 0,
-        "pointsFor": 1228.24,
-        "pointsAgainst": 1351.34,
+        "pointsFor": 1349,
+        "pointsAgainst": 1487.04,
         "placement": null,
         "madePlayoffs": false,
         "isChampion": false,
-        "streak": "2W"
+        "streak": "1L"
       },
       "currentStreak": {
         "season": "2026",
-        "value": "2W"
+        "value": "1L"
       }
     },
     {
@@ -1740,6 +1740,94 @@
       }
     },
     {
+      "id": "916802530590441472",
+      "displayName": "DucksofAFeather",
+      "avatar": "15d7cf259bc30eab8f6120f45f652fb6",
+      "seasons": [
+        {
+          "season": "2025",
+          "teamName": "RussellMania",
+          "wins": 2,
+          "losses": 12,
+          "ties": 0,
+          "pointsFor": 1367.94,
+          "pointsAgainst": 1697.04,
+          "placement": 11,
+          "madePlayoffs": false,
+          "isChampion": false,
+          "streak": "6L"
+        },
+        {
+          "season": "2026",
+          "teamName": "Puka n Rally",
+          "wins": 8,
+          "losses": 5,
+          "ties": 0,
+          "pointsFor": 1457.82,
+          "pointsAgainst": 1367.1,
+          "placement": null,
+          "madePlayoffs": true,
+          "isChampion": false,
+          "streak": "1W"
+        }
+      ],
+      "career": {
+        "wins": 10,
+        "losses": 17,
+        "ties": 0,
+        "pointsFor": 2825.76,
+        "pointsAgainst": 3064.14,
+        "championships": 0,
+        "playoffAppearances": 1,
+        "gamesPlayed": 27,
+        "winPct": 0.3704
+      },
+      "seasonsPlayed": 2,
+      "bestSeason": {
+        "season": "2026",
+        "teamName": "Puka n Rally",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1457.82,
+        "pointsAgainst": 1367.1,
+        "placement": null,
+        "madePlayoffs": true,
+        "isChampion": false,
+        "streak": "1W"
+      },
+      "worstSeason": {
+        "season": "2025",
+        "teamName": "RussellMania",
+        "wins": 2,
+        "losses": 12,
+        "ties": 0,
+        "pointsFor": 1367.94,
+        "pointsAgainst": 1697.04,
+        "placement": 11,
+        "madePlayoffs": false,
+        "isChampion": false,
+        "streak": "6L"
+      },
+      "mostRecentSeason": {
+        "season": "2026",
+        "teamName": "Puka n Rally",
+        "wins": 8,
+        "losses": 5,
+        "ties": 0,
+        "pointsFor": 1457.82,
+        "pointsAgainst": 1367.1,
+        "placement": null,
+        "madePlayoffs": true,
+        "isChampion": false,
+        "streak": "1W"
+      },
+      "currentStreak": {
+        "season": "2026",
+        "value": "1W"
+      }
+    },
+    {
       "id": "457253887884128256",
       "displayName": "DavidsonDerek",
       "avatar": "5dadf4f70e824e3506646f13fc2105d4",
@@ -1825,94 +1913,6 @@
       "currentStreak": {
         "season": "2023",
         "value": "6L"
-      }
-    },
-    {
-      "id": "916802530590441472",
-      "displayName": "DucksofAFeather",
-      "avatar": "15d7cf259bc30eab8f6120f45f652fb6",
-      "seasons": [
-        {
-          "season": "2025",
-          "teamName": "RussellMania",
-          "wins": 2,
-          "losses": 12,
-          "ties": 0,
-          "pointsFor": 1367.94,
-          "pointsAgainst": 1697.04,
-          "placement": 11,
-          "madePlayoffs": false,
-          "isChampion": false,
-          "streak": "6L"
-        },
-        {
-          "season": "2026",
-          "teamName": "Puka n Rally",
-          "wins": 7,
-          "losses": 5,
-          "ties": 0,
-          "pointsFor": 1354.32,
-          "pointsAgainst": 1304.98,
-          "placement": null,
-          "madePlayoffs": true,
-          "isChampion": false,
-          "streak": "2L"
-        }
-      ],
-      "career": {
-        "wins": 9,
-        "losses": 17,
-        "ties": 0,
-        "pointsFor": 2722.26,
-        "pointsAgainst": 3002.02,
-        "championships": 0,
-        "playoffAppearances": 1,
-        "gamesPlayed": 26,
-        "winPct": 0.3462
-      },
-      "seasonsPlayed": 2,
-      "bestSeason": {
-        "season": "2026",
-        "teamName": "Puka n Rally",
-        "wins": 7,
-        "losses": 5,
-        "ties": 0,
-        "pointsFor": 1354.32,
-        "pointsAgainst": 1304.98,
-        "placement": null,
-        "madePlayoffs": true,
-        "isChampion": false,
-        "streak": "2L"
-      },
-      "worstSeason": {
-        "season": "2025",
-        "teamName": "RussellMania",
-        "wins": 2,
-        "losses": 12,
-        "ties": 0,
-        "pointsFor": 1367.94,
-        "pointsAgainst": 1697.04,
-        "placement": 11,
-        "madePlayoffs": false,
-        "isChampion": false,
-        "streak": "6L"
-      },
-      "mostRecentSeason": {
-        "season": "2026",
-        "teamName": "Puka n Rally",
-        "wins": 7,
-        "losses": 5,
-        "ties": 0,
-        "pointsFor": 1354.32,
-        "pointsAgainst": 1304.98,
-        "placement": null,
-        "madePlayoffs": true,
-        "isChampion": false,
-        "streak": "2L"
-      },
-      "currentStreak": {
-        "season": "2026",
-        "value": "2L"
       }
     },
     {
