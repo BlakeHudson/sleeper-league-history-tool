@@ -170,6 +170,11 @@ function rankTeams(teams, recordKey) {
 // is never counted. Assumes the official record has no median games of its
 // own (true for every season so far).
 function buildMedianStandings(seasons, identityMap) {
+  // rosterId -> last manager seen in that slot, so an ownerless roster can be
+  // labeled with whose team it used to be (Sleeper keeps roster ids stable
+  // across league renewals). Seasons arrive in chronological order.
+  const lastManagerByRoster = new Map();
+
   return seasons.map((season) => {
     const teamByRoster = new Map(season.teams.map((t) => [t.rosterId, t]));
     const gamesPlayed = Math.max(0, ...season.teams.map((t) => t.wins + t.losses + t.ties));
@@ -183,6 +188,7 @@ function buildMedianStandings(seasons, identityMap) {
           personId: team ? resolveOwnerId(identityMap, team.ownerId) : null,
           displayName: team?.displayName || null,
           teamName: team?.teamName || null,
+          formerManager: team ? null : lastManagerByRoster.get(rosterId) || null,
           actual: team ? { wins: team.wins, losses: team.losses, ties: team.ties } : emptyRecord(),
           vsMedian: emptyRecord(),
           pointsFor: team ? team.pointsFor : 0
@@ -218,6 +224,14 @@ function buildMedianStandings(seasons, identityMap) {
           }
         }
       }
+    }
+
+    for (const team of season.teams) {
+      lastManagerByRoster.set(team.rosterId, {
+        personId: resolveOwnerId(identityMap, team.ownerId),
+        displayName: team.displayName,
+        season: season.season
+      });
     }
 
     const teams = [...rows.values()];

@@ -54,8 +54,20 @@
         return games ? (r.wins + r.ties * 0.5) / games : 0;
       }
 
+      function noManagerLabel(team) {
+        const former = team.formerManager;
+        if (!former) return "No manager";
+        return `No manager (${namesById.get(former.personId) || former.displayName}'s former team)`;
+      }
+
       function managerCell(team) {
-        if (!team.personId) return '<span class="muted">(no manager)</span>';
+        if (!team.personId) {
+          const former = team.formerManager;
+          const note = former
+            ? `<div class="muted small" title="Sleeper lists no owner for roster slot ${team.rosterId} this season">Unowned slot · <a class="person-link" href="${personLink({ id: former.personId })}">${escapeHtml(namesById.get(former.personId) || former.displayName)}</a>'s team in ${escapeHtml(former.season)}</div>`
+            : `<div class="muted small">Unowned slot ${team.rosterId}</div>`;
+          return `<em>No manager</em>${note}`;
+        }
         const name = namesById.get(team.personId) || team.displayName;
         const teamName = team.teamName ? `<div class="muted small">${escapeHtml(team.teamName)}</div>` : "";
         return `<a class="person-link" href="${personLink({ id: team.personId })}">${escapeHtml(name)}</a>${teamName}`;
@@ -80,7 +92,7 @@
         const cut = season.playoffTeams;
         const gained = season.teams.filter((t) => t.combinedSeed <= cut && t.actualSeed > cut);
         const lost = season.teams.filter((t) => t.combinedSeed > cut && t.actualSeed <= cut);
-        const names = (teams) => teams.map((t) => escapeHtml(namesById.get(t.personId) || t.displayName || "(no manager)")).join(", ") || "None";
+        const names = (teams) => teams.map((t) => escapeHtml(t.personId ? namesById.get(t.personId) || t.displayName : noManagerLabel(t))).join(", ") || "None";
 
         document.getElementById("viewTitle").textContent = `${season.season} Regular Season`;
         document.getElementById("summary").innerHTML = `
