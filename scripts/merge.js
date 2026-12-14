@@ -131,6 +131,118 @@ function buildHeadToHead(seasons, identityMap) {
   return result;
 }
 
+function median(values) {
+  const sorted = [...values].sort((a, b) => a - b);
+  const mid = Math.floor(sorted.length / 2);
+  return sorted.length % 2 ? sorted[mid] : (sorted[mid - 1] + sorted[mid]) / 2;
+}
+
+function emptyRecord() {
+  return { wins: 0, losses: 0, ties: 0 };
+}
+
+function addResult(record, own, other) {
+  if (own > other) record.wins += 1;
+  else if (own < other) record.losses += 1;
+  else record.ties += 1;
+}
+
+// Sleeper's default standings order: win % first, then points for.
+function rankTeams(teams, recordKey) {
+  const ordered = [...teams].sort(
+    (a, b) => winPct(b[recordKey]) - winPct(a[recordKey]) || b.pointsFor - a.pointsFor
+  );
+  ordered.forEach((team, index) => {
+    team[`${recordKey}Seed`] = index + 1;
+  });
+}
+
+// Re-plays each regular season as if the league used median scoring: on top
+// of the normal head-to-head game, every team also "plays" the league median
+// that week (win if above it, loss if below it).
+//
+// The actual record and points for come from Sleeper's official standings,
+// not from re-scoring matchups: stat corrections can move a score after
+// Sleeper has locked a W/L (2024 week 2 BradleyFF vs SourBoBread, 89.22 to
+// 89.02), and the official record is what decided the real playoff field.
+// Median games use the weekly scores, and only for weeks Sleeper has
+// finalized (games played in the official standings), so an in-progress week
+// is never counted. Assumes the official record has no median games of its
+// own (true for every season so far).
+function buildMedianStandings(seasons, identityMap) {
+  return seasons.map((season) => {
+    const teamByRoster = new Map(season.teams.map((t) => [t.rosterId, t]));
+    const gamesPlayed = Math.max(0, ...season.teams.map((t) => t.wins + t.losses + t.ties));
+    const rows = new Map();
+
+    function ensureRow(rosterId) {
+      if (!rows.has(rosterId)) {
+        const team = teamByRoster.get(rosterId);
+        rows.set(rosterId, {
+          rosterId,
+          personId: team ? resolveOwnerId(identityMap, team.ownerId) : null,
+          displayName: team?.displayName || null,
+          teamName: team?.teamName || null,
+          actual: team ? { wins: team.wins, losses: team.losses, ties: team.ties } : emptyRecord(),
+          vsMedian: emptyRecord(),
+          pointsFor: team ? team.pointsFor : 0
+        });
+      }
+      return rows.get(rosterId);
+    }
+
+    const byWeek = new Map();
+    for (const matchup of season.headToHead) {
+      if (matchup.week > gamesPlayed) continue;
+      if (!byWeek.has(matchup.week)) byWeek.set(matchup.week, []);
+      byWeek.get(matchup.week).push(matchup);
+    }
+
+    const weeks = [];
+    for (const [week, matchups] of [...byWeek.entries()].sort((a, b) => a[0] - b[0])) {
+      const weekMedian = median(matchups.flatMap((m) => [m.scoreA, m.scoreB]));
+      weeks.push({ week, median: Number(weekMedian.toFixed(2)) });
+
+      for (const m of matchups) {
+        for (const [rosterId, own, other] of [
+          [m.rosterA, m.scoreA, m.scoreB],
+          [m.rosterB, m.scoreB, m.scoreA]
+        ]) {
+          const row = ensureRow(rosterId);
+          addResult(row.vsMedian, own, weekMedian);
+          // Ownerless rosters have no official standings row, so their real
+          // games and points are rebuilt from the scores.
+          if (!teamByRoster.has(rosterId)) {
+            addResult(row.actual, own, other);
+            row.pointsFor += own;
+          }
+        }
+      }
+    }
+
+    const teams = [...rows.values()];
+    for (const team of teams) {
+      team.pointsFor = Number(team.pointsFor.toFixed(2));
+      team.combined = {
+        wins: team.actual.wins + team.vsMedian.wins,
+        losses: team.actual.losses + team.vsMedian.losses,
+        ties: team.actual.ties + team.vsMedian.ties
+      };
+    }
+    rankTeams(teams, "actual");
+    rankTeams(teams, "combined");
+    teams.sort((a, b) => a.combinedSeed - b.combinedSeed);
+
+    return {
+      season: season.season,
+      playoffTeams: season.playoffTeams,
+      weeksPlayed: weeks.length,
+      weeklyMedians: weeks,
+      teams
+    };
+  });
+}
+
 function main() {
   const historical = JSON.parse(fs.readFileSync(HISTORICAL_PATH, "utf8"));
   const current = fs.existsSync(CURRENT_PATH) ? JSON.parse(fs.readFileSync(CURRENT_PATH, "utf8")) : null;
@@ -152,7 +264,8 @@ function main() {
     sourceLeagueId: historical.sourceLeagueId,
     seasonsCovered: seasons.map((s) => s.season),
     people: peopleList,
-    headToHead
+    headToHead,
+    medianStandings: buildMedianStandings(seasons, identityMap)
   };
 
   fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });

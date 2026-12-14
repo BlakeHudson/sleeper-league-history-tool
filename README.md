@@ -25,6 +25,9 @@ Live site (after Pages is enabled — see below): `https://<your-github-username
    - `index.html` — all-time leaderboard
    - `person.html?id=<owner_id>` — one manager's career page
    - `head-to-head.html` — head-to-head grid between every manager
+   - `median-standings.html` — regular-season standings as if league median
+     scoring were on (each team also plays the weekly median), per season
+     and all-time
 
 ## Running it locally
 

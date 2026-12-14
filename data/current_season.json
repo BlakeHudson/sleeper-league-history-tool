@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:04:21.645Z",
+  "generatedAt": "2026-12-14T11:07:56.946Z",
   "sourceLeagueId": "1388349774029164544",
   "season": {
     "season": "2026",
@@ -763,22 +763,22 @@
         "week": 14,
         "rosterA": 1,
         "rosterB": 2,
-        "scoreA": 111.62,
+        "scoreA": 114.02,
         "scoreB": 127.68
       },
       {
         "week": 14,
         "rosterA": 3,
         "rosterB": 7,
-        "scoreA": 90.26,
+        "scoreA": 106.44,
         "scoreB": 79.78
       },
       {
         "week": 14,
         "rosterA": 4,
         "rosterB": 10,
-        "scoreA": 165.78,
-        "scoreB": 133
+        "scoreA": 165.88,
+        "scoreB": 136.4
       },
       {
         "week": 14,
@@ -798,7 +798,7 @@
         "week": 14,
         "rosterA": 9,
         "rosterB": 12,
-        "scoreA": 85.94,
+        "scoreA": 87.84,
         "scoreB": 107.8
       }
     ]

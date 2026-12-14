@@ -192,3 +192,65 @@ footer.site-footer {
   font-size: 0.85em;
   padding: 20px 0;
 }
+
+.small {
+  font-size: 0.82em;
+}
+
+.season-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.season-picker button {
+  font: inherit;
+  font-weight: 700;
+  font-size: 0.9em;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(20, 83, 45, 0.3);
+  background: rgba(20, 83, 45, 0.06);
+  color: var(--turf-dark);
+  cursor: pointer;
+}
+
+.season-picker button.active {
+  background: var(--gold);
+  border-color: var(--gold-dark);
+  color: var(--ink);
+}
+
+table.static th {
+  cursor: default;
+}
+
+tr.playoff-cut td {
+  border-bottom: 3px dashed var(--gold-dark);
+}
+
+.stat-tile .value.small-value {
+  font-size: 1em;
+  white-space: normal;
+}
+
+.delta-up {
+  color: var(--turf);
+  font-weight: 700;
+}
+
+.delta-down {
+  color: var(--danger);
+  font-weight: 700;
+}
+
+.badge.in {
+  background: var(--turf);
+  color: var(--paper);
+}
+
+.badge.out {
+  background: var(--danger);
+  color: var(--paper);
+}

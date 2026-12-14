@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Median Standings</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%F0%9F%8F%88</text></svg>" />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="site-header">
+        <h1>Median Standings</h1>
+        <nav class="site-nav">
+          <a href="index.html">Leaderboard</a>
+          <a href="head-to-head.html">Head-to-Head</a>
+          <a href="median-standings.html" class="active">Median Standings</a>
+          <a href="audit-commish.html">🔍 Audit Commish</a>
+        </nav>
+      </header>
+
+      <section class="panel">
+        <p class="muted">
+          What the regular-season standings would look like with league median scoring: each week, every team also plays the league median,
+          winning if it scored above the median that week and losing if it scored below it. Seeds are ordered by win %, then points for.
+          Playoff games are not included.
+        </p>
+        <div class="season-picker" id="seasonPicker"></div>
+      </section>
+
+      <section class="panel">
+        <h2 id="viewTitle"></h2>
+        <div id="summary"></div>
+        <div id="content">Loading...</div>
+      </section>
+    </div>
+
+    <footer class="site-footer">Data from the Sleeper API, attributed by manager rather than roster slot.</footer>
+
+    <script src="assets/app.js"></script>
+    <script>
+      const ALL = "all";
+      let data = null;
+      let namesById = new Map();
+      let selected = null;
+      let allTimeSort = { key: "combinedPct", direction: "desc" };
+
+      function record(r) {
+        return r.ties ? `${r.wins}-${r.losses}-${r.ties}` : `${r.wins}-${r.losses}`;
+      }
+
+      function pct(r) {
+        const games = r.wins + r.losses + r.ties;
+        return games ? (r.wins + r.ties * 0.5) / games : 0;
+      }
+
+      function managerCell(team) {
+        if (!team.personId) return '<span class="muted">(no manager)</span>';
+        const name = namesById.get(team.personId) || team.displayName;
+        const teamName = team.teamName ? `<div class="muted small">${escapeHtml(team.teamName)}</div>` : "";
+        return `<a class="person-link" href="${personLink({ id: team.personId })}">${escapeHtml(name)}</a>${teamName}`;
+      }
+
+      function seedChange(team) {
+        const diff = team.actualSeed - team.combinedSeed;
+        if (diff > 0) return `<span class="delta-up">▲ ${diff}</span>`;
+        if (diff < 0) return `<span class="delta-down">▼ ${-diff}</span>`;
+        return '<span class="muted">—</span>';
+      }
+
+      function renderPicker() {
+        const seasons = data.medianStandings.map((s) => s.season).reverse();
+        const options = [...seasons.map((s) => ({ value: s, label: s })), { value: ALL, label: "All seasons" }];
+        document.getElementById("seasonPicker").innerHTML = options
+          .map((o) => `<button type="button" data-season="${o.value}" class="${o.value === selected ? "active" : ""}">${o.label}</button>`)
+          .join("");
+      }
+
+      function renderSeason(season) {
+        const cut = season.playoffTeams;
+        const gained = season.teams.filter((t) => t.combinedSeed <= cut && t.actualSeed > cut);
+        const lost = season.teams.filter((t) => t.combinedSeed > cut && t.actualSeed <= cut);
+        const names = (teams) => teams.map((t) => escapeHtml(namesById.get(t.personId) || t.displayName || "(no manager)")).join(", ") || "None";
+
+        document.getElementById("viewTitle").textContent = `${season.season} Regular Season`;
+        document.getElementById("summary").innerHTML = `
+          <div class="stat-grid">
+            <div class="stat-tile"><div class="label">Weeks counted</div><div class="value">${season.weeksPlayed}</div></div>
+            <div class="stat-tile"><div class="label">Playoff spots</div><div class="value">${cut}</div></div>
+            <div class="stat-tile"><div class="label">Would make playoffs</div><div class="value small-value">${names(gained)}</div></div>
+            <div class="stat-tile"><div class="label">Would miss playoffs</div><div class="value small-value">${names(lost)}</div></div>
+          </div>
+        `;
+
+        if (!season.weeksPlayed) {
+          document.getElementById("content").innerHTML = '<p class="muted">No completed regular-season weeks yet.</p>';
+          return;
+        }
+
+        const rows = season.teams
+          .map((team) => {
+            const inMedian = team.combinedSeed <= cut;
+            const inActual = team.actualSeed <= cut;
+            const flag = inMedian && !inActual ? ' <span class="badge in">IN</span>' : !inMedian && inActual ? ' <span class="badge out">OUT</span>' : "";
+            return `
+              <tr class="${team.combinedSeed === cut ? "playoff-cut" : ""}">
+                <td><strong>${team.combinedSeed}</strong>${flag}</td>
+                <td>${managerCell(team)}</td>
+                <td><strong>${record(team.combined)}</strong></td>
+                <td>${record(team.actual)}</td>
+                <td>${record(team.vsMedian)}</td>
+                <td>${formatPoints(team.pointsFor)}</td>
+                <td>${team.actualSeed}</td>
+                <td>${seedChange(team)}</td>
+              </tr>
+            `;
+          })
+          .join("");
+
+        document.getElementById("content").innerHTML = `
+          <div class="table-scroll">
+            <table class="static">
+              <thead>
+                <tr>
+                  <th>Median Seed</th><th>Manager</th><th>Median Record</th><th>Actual</th><th>vs Median</th>
+                  <th>Pts For</th><th>Actual Seed</th><th>Change</th>
+                </tr>
+              </thead>
+              <tbody>${rows}</tbody>
+            </table>
+          </div>
+          <p class="muted small">The line marks the playoff cut. IN / OUT flags teams whose playoff fate flips under median scoring.</p>
+        `;
+      }
+
+      function buildAllTime() {
+        const byPerson = new Map();
+        for (const season of data.medianStandings) {
+          if (!season.weeksPlayed) continue;
+          for (const team of season.teams) {
+            if (!team.personId) continue;
+            if (!byPerson.has(team.personId)) {
+              byPerson.set(team.personId, {
+                id: team.personId,
+                name: namesById.get(team.personId) || team.displayName,
+                seasons: 0,
+                actual: { wins: 0, losses: 0, ties: 0 },
+                vsMedian: { wins: 0, losses: 0, ties: 0 },
+                combined: { wins: 0, losses: 0, ties: 0 },
+                actualPlayoffs: 0,
+                medianPlayoffs: 0
+              });
+            }
+            const row = byPerson.get(team.personId);
+            row.seasons += 1;
+            for (const key of ["actual", "vsMedian", "combined"]) {
+              row[key].wins += team[key].wins;
+              row[key].losses += team[key].losses;
+              row[key].ties += team[key].ties;
+            }
+            if (team.actualSeed <= season.playoffTeams) row.actualPlayoffs += 1;
+            if (team.combinedSeed <= season.playoffTeams) row.medianPlayoffs += 1;
+          }
+        }
+        return [...byPerson.values()].map((row) => ({
+          ...row,
+          actualPct: pct(row.actual),
+          medianPct: pct(row.vsMedian),
+          combinedPct: pct(row.combined),
+          playoffDiff: row.medianPlayoffs - row.actualPlayoffs
+        }));
+      }
+
+      function renderAllTime() {
+        document.getElementById("viewTitle").textContent = "All Seasons";
+        document.getElementById("summary").innerHTML = "";
+
+        const direction = allTimeSort.direction === "asc" ? 1 : -1;
+        const rows = buildAllTime().sort((a, b) => {
+          const av = a[allTimeSort.key];
+          const bv = b[allTimeSort.key];
+          if (typeof av === "number") return (av - bv) * direction || b.combinedPct - a.combinedPct;
+          return String(av).localeCompare(String(bv)) * direction;
+        });
+
+        const body = rows
+          .map((row) => {
+            const diff = row.playoffDiff > 0 ? `<span class="delta-up">+${row.playoffDiff}</span>` : row.playoffDiff < 0 ? `<span class="delta-down">${row.playoffDiff}</span>` : '<span class="muted">—</span>';
+            return `
+              <tr>
+                <td><a class="person-link" href="${personLink({ id: row.id })}">${escapeHtml(row.name)}</a></td>
+                <td>${row.seasons}</td>
+                <td><strong>${record(row.combined)}</strong></td>
+                <td>${formatPct(row.combinedPct)}</td>
+                <td>${record(row.actual)}</td>
+                <td>${formatPct(row.actualPct)}</td>
+                <td>${record(row.vsMedian)}</td>
+                <td>${formatPct(row.medianPct)}</td>
+                <td>${row.actualPlayoffs}</td>
+                <td>${row.medianPlayoffs}</td>
+                <td>${diff}</td>
+              </tr>
+            `;
+          })
+          .join("");
+
+        const header = [
+          ["name", "Manager"], ["seasons", "Seasons"], ["combinedPct", "Median Record"], ["combinedPct", "Median Win %"],
+          ["actualPct", "Actual"], ["actualPct", "Actual Win %"], ["medianPct", "vs Median"], ["medianPct", "vs Median %"],
+          ["actualPlayoffs", "Playoffs (Actual)"], ["medianPlayoffs", "Playoffs (Median)"], ["playoffDiff", "Diff"]
+        ].map(([key, label]) => `<th data-key="${key}">${label}</th>`).join("");
+
+        document.getElementById("content").innerHTML = `
+          <div class="table-scroll">
+            <table>
+              <thead><tr>${header}</tr></thead>
+              <tbody>${body}</tbody>
+            </table>
+          </div>
+          <p class="muted small">Playoff counts are by regular-season seed. Includes the current season's completed weeks.</p>
+        `;
+      }
+
+      function render() {
+        renderPicker();
+        if (selected === ALL) renderAllTime();
+        else renderSeason(data.medianStandings.find((s) => s.season === selected));
+      }
+
+      document.getElementById("seasonPicker").addEventListener("click", (event) => {
+        const button = event.target.closest("button[data-season]");
+        if (!button) return;
+        selected = button.getAttribute("data-season");
+        history.replaceState(null, "", `?season=${encodeURIComponent(selected)}`);
+        render();
+      });
+
+      document.getElementById("content").addEventListener("click", (event) => {
+        const th = event.target.closest("th[data-key]");
+        if (!th || selected !== ALL) return;
+        const key = th.getAttribute("data-key");
+        if (allTimeSort.key === key) {
+          allTimeSort.direction = allTimeSort.direction === "asc" ? "desc" : "asc";
+        } else {
+          allTimeSort = { key, direction: key === "name" ? "asc" : "desc" };
+        }
+        renderAllTime();
+      });
+
+      loadHistory()
+        .then((loaded) => {
+          data = loaded;
+          if (!data.medianStandings?.length) throw new Error("history.json has no median standings; re-run npm run merge");
+          namesById = new Map(data.people.map((p) => [p.id, p.displayName]));
+          const seasons = data.medianStandings.map((s) => s.season);
+          const requested = new URLSearchParams(location.search).get("season");
+          const latestPlayed = [...data.medianStandings].reverse().find((s) => s.weeksPlayed)?.season;
+          selected = requested === ALL || seasons.includes(requested) ? requested : latestPlayed || seasons[seasons.length - 1];
+          render();
+        })
+        .catch((error) => {
+          document.getElementById("content").textContent = `Failed to load history data: ${error.message}`;
+        });
+    </script>
+  </body>
+</html>

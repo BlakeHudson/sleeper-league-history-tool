@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T04:04:21.756Z",
+  "generatedAt": "2026-12-14T11:07:57.298Z",
   "sourceLeagueId": "1388349774029164544",
   "seasonsCovered": [
     "2022",
@@ -3518,5 +3518,1768 @@
         "ties": 0
       }
     }
-  }
+  },
+  "medianStandings": [
+    {
+      "season": "2022",
+      "playoffTeams": 6,
+      "weeksPlayed": 14,
+      "weeklyMedians": [
+        {
+          "week": 1,
+          "median": 112.45
+        },
+        {
+          "week": 2,
+          "median": 114.71
+        },
+        {
+          "week": 3,
+          "median": 105.72
+        },
+        {
+          "week": 4,
+          "median": 106.93
+        },
+        {
+          "week": 5,
+          "median": 110.19
+        },
+        {
+          "week": 6,
+          "median": 98.74
+        },
+        {
+          "week": 7,
+          "median": 105.51
+        },
+        {
+          "week": 8,
+          "median": 121.71
+        },
+        {
+          "week": 9,
+          "median": 107.61
+        },
+        {
+          "week": 10,
+          "median": 104.88
+        },
+        {
+          "week": 11,
+          "median": 104.88
+        },
+        {
+          "week": 12,
+          "median": 119.67
+        },
+        {
+          "week": 13,
+          "median": 122.09
+        },
+        {
+          "week": 14,
+          "median": 98.64
+        }
+      ],
+      "teams": [
+        {
+          "rosterId": 1,
+          "personId": "721922093368827904",
+          "displayName": "Buzzdilla",
+          "teamName": "Wet with Sweat",
+          "actual": {
+            "wins": 14,
+            "losses": 0,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 11,
+            "losses": 3,
+            "ties": 0
+          },
+          "pointsFor": 1815.94,
+          "combined": {
+            "wins": 25,
+            "losses": 3,
+            "ties": 0
+          },
+          "actualSeed": 1,
+          "combinedSeed": 1
+        },
+        {
+          "rosterId": 11,
+          "personId": "870731702706946048",
+          "displayName": "yenamacarena",
+          "teamName": null,
+          "actual": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 11,
+            "losses": 3,
+            "ties": 0
+          },
+          "pointsFor": 1695.14,
+          "combined": {
+            "wins": 21,
+            "losses": 7,
+            "ties": 0
+          },
+          "actualSeed": 2,
+          "combinedSeed": 2
+        },
+        {
+          "rosterId": 10,
+          "personId": "864949273853308928",
+          "displayName": "SourBoBread",
+          "teamName": "SourBoBread",
+          "actual": {
+            "wins": 9,
+            "losses": 5,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "pointsFor": 1511.72,
+          "combined": {
+            "wins": 19,
+            "losses": 9,
+            "ties": 0
+          },
+          "actualSeed": 3,
+          "combinedSeed": 3
+        },
+        {
+          "rosterId": 4,
+          "personId": "868708583389454336",
+          "displayName": "GeauxGibbs",
+          "teamName": null,
+          "actual": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "pointsFor": 1577.6,
+          "combined": {
+            "wins": 16,
+            "losses": 12,
+            "ties": 0
+          },
+          "actualSeed": 4,
+          "combinedSeed": 4
+        },
+        {
+          "rosterId": 3,
+          "personId": "868907495270322176",
+          "displayName": "LaMuertePeluda",
+          "teamName": "La Muerte Peluda",
+          "actual": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "pointsFor": 1656.98,
+          "combined": {
+            "wins": 14,
+            "losses": 14,
+            "ties": 0
+          },
+          "actualSeed": 5,
+          "combinedSeed": 5
+        },
+        {
+          "rosterId": 2,
+          "personId": "868911262652846080",
+          "displayName": "bigben634",
+          "teamName": "2 Girls 1 Kupp ",
+          "actual": {
+            "wins": 6,
+            "losses": 8,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "pointsFor": 1570.08,
+          "combined": {
+            "wins": 14,
+            "losses": 14,
+            "ties": 0
+          },
+          "actualSeed": 8,
+          "combinedSeed": 6
+        },
+        {
+          "rosterId": 6,
+          "personId": "861752860176691200",
+          "displayName": "gamesjary",
+          "teamName": "Mahomes is Overrated",
+          "actual": {
+            "wins": 6,
+            "losses": 8,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 6,
+            "losses": 8,
+            "ties": 0
+          },
+          "pointsFor": 1481.2,
+          "combined": {
+            "wins": 12,
+            "losses": 16,
+            "ties": 0
+          },
+          "actualSeed": 9,
+          "combinedSeed": 7
+        },
+        {
+          "rosterId": 12,
+          "personId": "457253887884128256",
+          "displayName": "DavidsonDerek",
+          "teamName": "First Place",
+          "actual": {
+            "wins": 6,
+            "losses": 8,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 5,
+            "losses": 9,
+            "ties": 0
+          },
+          "pointsFor": 1602.06,
+          "combined": {
+            "wins": 11,
+            "losses": 17,
+            "ties": 0
+          },
+          "actualSeed": 7,
+          "combinedSeed": 8
+        },
+        {
+          "rosterId": 9,
+          "personId": "869330635821621248",
+          "displayName": "JustForTheHallavant",
+          "teamName": null,
+          "actual": {
+            "wins": 6,
+            "losses": 8,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 5,
+            "losses": 9,
+            "ties": 0
+          },
+          "pointsFor": 1429.46,
+          "combined": {
+            "wins": 11,
+            "losses": 17,
+            "ties": 0
+          },
+          "actualSeed": 10,
+          "combinedSeed": 9
+        },
+        {
+          "rosterId": 5,
+          "personId": "869290352429924352",
+          "displayName": "spena",
+          "teamName": null,
+          "actual": {
+            "wins": 6,
+            "losses": 8,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 4,
+            "losses": 10,
+            "ties": 0
+          },
+          "pointsFor": 1602.06,
+          "combined": {
+            "wins": 10,
+            "losses": 18,
+            "ties": 0
+          },
+          "actualSeed": 6,
+          "combinedSeed": 10
+        },
+        {
+          "rosterId": 7,
+          "personId": "699405229212377088",
+          "displayName": "SoySauceLife",
+          "teamName": "Koo Koo 4 Koo",
+          "actual": {
+            "wins": 4,
+            "losses": 10,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 6,
+            "losses": 8,
+            "ties": 0
+          },
+          "pointsFor": 1502.92,
+          "combined": {
+            "wins": 10,
+            "losses": 18,
+            "ties": 0
+          },
+          "actualSeed": 11,
+          "combinedSeed": 11
+        },
+        {
+          "rosterId": 8,
+          "personId": "868334811373277184",
+          "displayName": "Izzy3608",
+          "teamName": "Dakstreet boys ",
+          "actual": {
+            "wins": 2,
+            "losses": 12,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 3,
+            "losses": 11,
+            "ties": 0
+          },
+          "pointsFor": 1294.52,
+          "combined": {
+            "wins": 5,
+            "losses": 23,
+            "ties": 0
+          },
+          "actualSeed": 12,
+          "combinedSeed": 12
+        }
+      ]
+    },
+    {
+      "season": "2023",
+      "playoffTeams": 6,
+      "weeksPlayed": 14,
+      "weeklyMedians": [
+        {
+          "week": 1,
+          "median": 98.04
+        },
+        {
+          "week": 2,
+          "median": 119.15
+        },
+        {
+          "week": 3,
+          "median": 112.37
+        },
+        {
+          "week": 4,
+          "median": 97.11
+        },
+        {
+          "week": 5,
+          "median": 116.73
+        },
+        {
+          "week": 6,
+          "median": 104.65
+        },
+        {
+          "week": 7,
+          "median": 110.32
+        },
+        {
+          "week": 8,
+          "median": 127.24
+        },
+        {
+          "week": 9,
+          "median": 98.86
+        },
+        {
+          "week": 10,
+          "median": 109.62
+        },
+        {
+          "week": 11,
+          "median": 111.8
+        },
+        {
+          "week": 12,
+          "median": 119.95
+        },
+        {
+          "week": 13,
+          "median": 116.23
+        },
+        {
+          "week": 14,
+          "median": 116.89
+        }
+      ],
+      "teams": [
+        {
+          "rosterId": 3,
+          "personId": "868907495270322176",
+          "displayName": "LaMuertePeluda",
+          "teamName": "La Muerte Peluda",
+          "actual": {
+            "wins": 11,
+            "losses": 3,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 9,
+            "losses": 5,
+            "ties": 0
+          },
+          "pointsFor": 1737.66,
+          "combined": {
+            "wins": 20,
+            "losses": 8,
+            "ties": 0
+          },
+          "actualSeed": 1,
+          "combinedSeed": 1
+        },
+        {
+          "rosterId": 11,
+          "personId": "870731702706946048",
+          "displayName": "yenamacarena",
+          "teamName": null,
+          "actual": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 9,
+            "losses": 5,
+            "ties": 0
+          },
+          "pointsFor": 1611.68,
+          "combined": {
+            "wins": 19,
+            "losses": 9,
+            "ties": 0
+          },
+          "actualSeed": 3,
+          "combinedSeed": 2
+        },
+        {
+          "rosterId": 5,
+          "personId": "869290352429924352",
+          "displayName": "spena",
+          "teamName": null,
+          "actual": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "pointsFor": 1614.78,
+          "combined": {
+            "wins": 18,
+            "losses": 10,
+            "ties": 0
+          },
+          "actualSeed": 2,
+          "combinedSeed": 3
+        },
+        {
+          "rosterId": 8,
+          "personId": "868334811373277184",
+          "displayName": "Izzy3608",
+          "teamName": "Run CMC",
+          "actual": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 9,
+            "losses": 5,
+            "ties": 0
+          },
+          "pointsFor": 1688.78,
+          "combined": {
+            "wins": 17,
+            "losses": 11,
+            "ties": 0
+          },
+          "actualSeed": 5,
+          "combinedSeed": 4
+        },
+        {
+          "rosterId": 7,
+          "personId": "699405229212377088",
+          "displayName": "SoySauceLife",
+          "teamName": "Koo Koo 4 Koo",
+          "actual": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 9,
+            "losses": 5,
+            "ties": 0
+          },
+          "pointsFor": 1684.62,
+          "combined": {
+            "wins": 16,
+            "losses": 12,
+            "ties": 0
+          },
+          "actualSeed": 7,
+          "combinedSeed": 5
+        },
+        {
+          "rosterId": 9,
+          "personId": "326033318967533568",
+          "displayName": "Pierson",
+          "teamName": null,
+          "actual": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "pointsFor": 1633.88,
+          "combined": {
+            "wins": 15,
+            "losses": 13,
+            "ties": 0
+          },
+          "actualSeed": 8,
+          "combinedSeed": 6
+        },
+        {
+          "rosterId": 2,
+          "personId": "992254609848696832",
+          "displayName": "kayla12345",
+          "teamName": "Esposa de Muerte Peluda",
+          "actual": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "pointsFor": 1581.7,
+          "combined": {
+            "wins": 15,
+            "losses": 13,
+            "ties": 0
+          },
+          "actualSeed": 6,
+          "combinedSeed": 7
+        },
+        {
+          "rosterId": 1,
+          "personId": "721922093368827904",
+          "displayName": "Buzzdilla",
+          "teamName": "Wet with Sweat",
+          "actual": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 5,
+            "losses": 9,
+            "ties": 0
+          },
+          "pointsFor": 1454.32,
+          "combined": {
+            "wins": 15,
+            "losses": 13,
+            "ties": 0
+          },
+          "actualSeed": 4,
+          "combinedSeed": 8
+        },
+        {
+          "rosterId": 10,
+          "personId": "864949273853308928",
+          "displayName": "SourBoBread",
+          "teamName": "SourBoBread",
+          "actual": {
+            "wins": 5,
+            "losses": 9,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "pointsFor": 1632.4,
+          "combined": {
+            "wins": 13,
+            "losses": 15,
+            "ties": 0
+          },
+          "actualSeed": 9,
+          "combinedSeed": 9
+        },
+        {
+          "rosterId": 12,
+          "personId": "457253887884128256",
+          "displayName": "DavidsonDerek",
+          "teamName": "Team Hallavant",
+          "actual": {
+            "wins": 4,
+            "losses": 10,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 4,
+            "losses": 10,
+            "ties": 0
+          },
+          "pointsFor": 1464.58,
+          "combined": {
+            "wins": 8,
+            "losses": 20,
+            "ties": 0
+          },
+          "actualSeed": 10,
+          "combinedSeed": 10
+        },
+        {
+          "rosterId": 6,
+          "personId": "861752860176691200",
+          "displayName": "gamesjary",
+          "teamName": "EEEEE EEEEEEEEE",
+          "actual": {
+            "wins": 3,
+            "losses": 11,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 4,
+            "losses": 10,
+            "ties": 0
+          },
+          "pointsFor": 1438.68,
+          "combined": {
+            "wins": 7,
+            "losses": 21,
+            "ties": 0
+          },
+          "actualSeed": 11,
+          "combinedSeed": 11
+        },
+        {
+          "rosterId": 4,
+          "personId": "868708583389454336",
+          "displayName": "GeauxGibbs",
+          "teamName": "Captain Kamaraca",
+          "actual": {
+            "wins": 1,
+            "losses": 13,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 4,
+            "losses": 10,
+            "ties": 0
+          },
+          "pointsFor": 1481.22,
+          "combined": {
+            "wins": 5,
+            "losses": 23,
+            "ties": 0
+          },
+          "actualSeed": 12,
+          "combinedSeed": 12
+        }
+      ]
+    },
+    {
+      "season": "2024",
+      "playoffTeams": 6,
+      "weeksPlayed": 14,
+      "weeklyMedians": [
+        {
+          "week": 1,
+          "median": 119.66
+        },
+        {
+          "week": 2,
+          "median": 117.04
+        },
+        {
+          "week": 3,
+          "median": 101.78
+        },
+        {
+          "week": 4,
+          "median": 115.27
+        },
+        {
+          "week": 5,
+          "median": 118.8
+        },
+        {
+          "week": 6,
+          "median": 107.12
+        },
+        {
+          "week": 7,
+          "median": 103.57
+        },
+        {
+          "week": 8,
+          "median": 123.37
+        },
+        {
+          "week": 9,
+          "median": 130.35
+        },
+        {
+          "week": 10,
+          "median": 110.04
+        },
+        {
+          "week": 11,
+          "median": 115.31
+        },
+        {
+          "week": 12,
+          "median": 110.14
+        },
+        {
+          "week": 13,
+          "median": 119.66
+        },
+        {
+          "week": 14,
+          "median": 123.69
+        }
+      ],
+      "teams": [
+        {
+          "rosterId": 4,
+          "personId": "868708583389454336",
+          "displayName": "GeauxGibbs",
+          "teamName": "Captain Kamaraca",
+          "actual": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "pointsFor": 1820.64,
+          "combined": {
+            "wins": 20,
+            "losses": 8,
+            "ties": 0
+          },
+          "actualSeed": 1,
+          "combinedSeed": 1
+        },
+        {
+          "rosterId": 1,
+          "personId": "721922093368827904",
+          "displayName": "Buzzdilla",
+          "teamName": "Wet with Sweat",
+          "actual": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 9,
+            "losses": 5,
+            "ties": 0
+          },
+          "pointsFor": 1803.56,
+          "combined": {
+            "wins": 19,
+            "losses": 9,
+            "ties": 0
+          },
+          "actualSeed": 2,
+          "combinedSeed": 2
+        },
+        {
+          "rosterId": 5,
+          "personId": "869290352429924352",
+          "displayName": "spena",
+          "teamName": null,
+          "actual": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 11,
+            "losses": 3,
+            "ties": 0
+          },
+          "pointsFor": 1743.34,
+          "combined": {
+            "wins": 19,
+            "losses": 9,
+            "ties": 0
+          },
+          "actualSeed": 4,
+          "combinedSeed": 3
+        },
+        {
+          "rosterId": 12,
+          "personId": "1128117893658513408",
+          "displayName": "ChuckBlazer",
+          "teamName": "Worst of the Best",
+          "actual": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "pointsFor": 1761.34,
+          "combined": {
+            "wins": 18,
+            "losses": 10,
+            "ties": 0
+          },
+          "actualSeed": 3,
+          "combinedSeed": 4
+        },
+        {
+          "rosterId": 2,
+          "personId": "992254609848696832",
+          "displayName": "kayla12345",
+          "teamName": "Esposa de Muerte Peluda",
+          "actual": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "pointsFor": 1717.72,
+          "combined": {
+            "wins": 15,
+            "losses": 13,
+            "ties": 0
+          },
+          "actualSeed": 6,
+          "combinedSeed": 5
+        },
+        {
+          "rosterId": 9,
+          "personId": "1130917842167361536",
+          "displayName": "BradleyFF",
+          "teamName": null,
+          "actual": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "pointsFor": 1553.2,
+          "combined": {
+            "wins": 15,
+            "losses": 13,
+            "ties": 0
+          },
+          "actualSeed": 8,
+          "combinedSeed": 6
+        },
+        {
+          "rosterId": 10,
+          "personId": "864949273853308928",
+          "displayName": "SourBoBread",
+          "teamName": "SourBoBread",
+          "actual": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "pointsFor": 1574.14,
+          "combined": {
+            "wins": 14,
+            "losses": 14,
+            "ties": 0
+          },
+          "actualSeed": 7,
+          "combinedSeed": 7
+        },
+        {
+          "rosterId": 3,
+          "personId": "868907495270322176",
+          "displayName": "LaMuertePeluda",
+          "teamName": "La Muerte Peluda",
+          "actual": {
+            "wins": 5,
+            "losses": 9,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "pointsFor": 1632.44,
+          "combined": {
+            "wins": 13,
+            "losses": 15,
+            "ties": 0
+          },
+          "actualSeed": 11,
+          "combinedSeed": 8
+        },
+        {
+          "rosterId": 11,
+          "personId": "870731702706946048",
+          "displayName": "yenamacarena",
+          "teamName": null,
+          "actual": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 4,
+            "losses": 10,
+            "ties": 0
+          },
+          "pointsFor": 1507.46,
+          "combined": {
+            "wins": 12,
+            "losses": 16,
+            "ties": 0
+          },
+          "actualSeed": 5,
+          "combinedSeed": 9
+        },
+        {
+          "rosterId": 8,
+          "personId": "868334811373277184",
+          "displayName": "Izzy3608",
+          "teamName": "Big Chubb energy ",
+          "actual": {
+            "wins": 6,
+            "losses": 8,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 5,
+            "losses": 9,
+            "ties": 0
+          },
+          "pointsFor": 1515.44,
+          "combined": {
+            "wins": 11,
+            "losses": 17,
+            "ties": 0
+          },
+          "actualSeed": 10,
+          "combinedSeed": 10
+        },
+        {
+          "rosterId": 7,
+          "personId": "699405229212377088",
+          "displayName": "SoySauceLife",
+          "teamName": "Will you be McBride?",
+          "actual": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 2,
+            "losses": 12,
+            "ties": 0
+          },
+          "pointsFor": 1437.72,
+          "combined": {
+            "wins": 9,
+            "losses": 19,
+            "ties": 0
+          },
+          "actualSeed": 9,
+          "combinedSeed": 11
+        },
+        {
+          "rosterId": 6,
+          "personId": "861752860176691200",
+          "displayName": "gamesjary",
+          "teamName": "Izzy is back in Last",
+          "actual": {
+            "wins": 1,
+            "losses": 13,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 2,
+            "losses": 12,
+            "ties": 0
+          },
+          "pointsFor": 1219.92,
+          "combined": {
+            "wins": 3,
+            "losses": 25,
+            "ties": 0
+          },
+          "actualSeed": 12,
+          "combinedSeed": 12
+        }
+      ]
+    },
+    {
+      "season": "2025",
+      "playoffTeams": 6,
+      "weeksPlayed": 14,
+      "weeklyMedians": [
+        {
+          "week": 1,
+          "median": 110.04
+        },
+        {
+          "week": 2,
+          "median": 107.25
+        },
+        {
+          "week": 3,
+          "median": 99.68
+        },
+        {
+          "week": 4,
+          "median": 124.2
+        },
+        {
+          "week": 5,
+          "median": 120.58
+        },
+        {
+          "week": 6,
+          "median": 112.31
+        },
+        {
+          "week": 7,
+          "median": 121.17
+        },
+        {
+          "week": 8,
+          "median": 100.95
+        },
+        {
+          "week": 9,
+          "median": 111.18
+        },
+        {
+          "week": 10,
+          "median": 117.17
+        },
+        {
+          "week": 11,
+          "median": 101.41
+        },
+        {
+          "week": 12,
+          "median": 114.2
+        },
+        {
+          "week": 13,
+          "median": 107.18
+        },
+        {
+          "week": 14,
+          "median": 113.76
+        }
+      ],
+      "teams": [
+        {
+          "rosterId": 12,
+          "personId": "1128117893658513408",
+          "displayName": "ChuckBlazer",
+          "teamName": "Flex Appeal",
+          "actual": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 11,
+            "losses": 3,
+            "ties": 0
+          },
+          "pointsFor": 1768.52,
+          "combined": {
+            "wins": 21,
+            "losses": 7,
+            "ties": 0
+          },
+          "actualSeed": 1,
+          "combinedSeed": 1
+        },
+        {
+          "rosterId": 1,
+          "personId": "721922093368827904",
+          "displayName": "Buzzdilla",
+          "teamName": "Wet with Sweat",
+          "actual": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "pointsFor": 1733.98,
+          "combined": {
+            "wins": 20,
+            "losses": 8,
+            "ties": 0
+          },
+          "actualSeed": 2,
+          "combinedSeed": 2
+        },
+        {
+          "rosterId": 8,
+          "personId": "868334811373277184",
+          "displayName": "Izzy3608",
+          "teamName": "Cookin’ with CMC",
+          "actual": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 10,
+            "losses": 4,
+            "ties": 0
+          },
+          "pointsFor": 1708.18,
+          "combined": {
+            "wins": 20,
+            "losses": 8,
+            "ties": 0
+          },
+          "actualSeed": 3,
+          "combinedSeed": 3
+        },
+        {
+          "rosterId": 6,
+          "personId": null,
+          "displayName": null,
+          "teamName": null,
+          "actual": {
+            "wins": 8,
+            "losses": 6,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 9,
+            "losses": 5,
+            "ties": 0
+          },
+          "pointsFor": 1616.08,
+          "combined": {
+            "wins": 17,
+            "losses": 11,
+            "ties": 0
+          },
+          "actualSeed": 5,
+          "combinedSeed": 4
+        },
+        {
+          "rosterId": 11,
+          "personId": "1026229879408320512",
+          "displayName": "MasMelas",
+          "teamName": "Good News Goofs",
+          "actual": {
+            "wins": 9,
+            "losses": 5,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "pointsFor": 1591.28,
+          "combined": {
+            "wins": 16,
+            "losses": 12,
+            "ties": 0
+          },
+          "actualSeed": 4,
+          "combinedSeed": 5
+        },
+        {
+          "rosterId": 7,
+          "personId": "699405229212377088",
+          "displayName": "SoySauceLife",
+          "teamName": "Koo Koo 4 Koo",
+          "actual": {
+            "wins": 6,
+            "losses": 8,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 9,
+            "losses": 5,
+            "ties": 0
+          },
+          "pointsFor": 1652.68,
+          "combined": {
+            "wins": 15,
+            "losses": 13,
+            "ties": 0
+          },
+          "actualSeed": 9,
+          "combinedSeed": 6
+        },
+        {
+          "rosterId": 10,
+          "personId": "721963492252385280",
+          "displayName": "wagner81",
+          "teamName": "Wagner’s Warriors",
+          "actual": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "pointsFor": 1562.06,
+          "combined": {
+            "wins": 14,
+            "losses": 14,
+            "ties": 0
+          },
+          "actualSeed": 7,
+          "combinedSeed": 7
+        },
+        {
+          "rosterId": 4,
+          "personId": "868708583389454336",
+          "displayName": "GeauxGibbs",
+          "teamName": "Captain Kamaraca",
+          "actual": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 5,
+            "losses": 9,
+            "ties": 0
+          },
+          "pointsFor": 1599.88,
+          "combined": {
+            "wins": 12,
+            "losses": 16,
+            "ties": 0
+          },
+          "actualSeed": 6,
+          "combinedSeed": 8
+        },
+        {
+          "rosterId": 3,
+          "personId": "868907495270322176",
+          "displayName": "LaMuertePeluda",
+          "teamName": "La Muerte Peluda",
+          "actual": {
+            "wins": 7,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 5,
+            "losses": 9,
+            "ties": 0
+          },
+          "pointsFor": 1512.04,
+          "combined": {
+            "wins": 12,
+            "losses": 16,
+            "ties": 0
+          },
+          "actualSeed": 8,
+          "combinedSeed": 9
+        },
+        {
+          "rosterId": 5,
+          "personId": "869290352429924352",
+          "displayName": "spena",
+          "teamName": null,
+          "actual": {
+            "wins": 4,
+            "losses": 10,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 6,
+            "losses": 8,
+            "ties": 0
+          },
+          "pointsFor": 1475.96,
+          "combined": {
+            "wins": 10,
+            "losses": 18,
+            "ties": 0
+          },
+          "actualSeed": 10,
+          "combinedSeed": 10
+        },
+        {
+          "rosterId": 2,
+          "personId": "992254609848696832",
+          "displayName": "kayla12345",
+          "teamName": "Esposa de Muerte Peluda",
+          "actual": {
+            "wins": 4,
+            "losses": 10,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 3,
+            "losses": 11,
+            "ties": 0
+          },
+          "pointsFor": 1469.4,
+          "combined": {
+            "wins": 7,
+            "losses": 21,
+            "ties": 0
+          },
+          "actualSeed": 11,
+          "combinedSeed": 11
+        },
+        {
+          "rosterId": 9,
+          "personId": "916802530590441472",
+          "displayName": "DucksofAFeather",
+          "teamName": "RussellMania",
+          "actual": {
+            "wins": 2,
+            "losses": 12,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 2,
+            "losses": 12,
+            "ties": 0
+          },
+          "pointsFor": 1367.94,
+          "combined": {
+            "wins": 4,
+            "losses": 24,
+            "ties": 0
+          },
+          "actualSeed": 12,
+          "combinedSeed": 12
+        }
+      ]
+    },
+    {
+      "season": "2026",
+      "playoffTeams": 6,
+      "weeksPlayed": 13,
+      "weeklyMedians": [
+        {
+          "week": 1,
+          "median": 115.26
+        },
+        {
+          "week": 2,
+          "median": 109.73
+        },
+        {
+          "week": 3,
+          "median": 110.71
+        },
+        {
+          "week": 4,
+          "median": 107.29
+        },
+        {
+          "week": 5,
+          "median": 116.9
+        },
+        {
+          "week": 6,
+          "median": 107.81
+        },
+        {
+          "week": 7,
+          "median": 111
+        },
+        {
+          "week": 8,
+          "median": 114.86
+        },
+        {
+          "week": 9,
+          "median": 108.87
+        },
+        {
+          "week": 10,
+          "median": 122.42
+        },
+        {
+          "week": 11,
+          "median": 105.23
+        },
+        {
+          "week": 12,
+          "median": 117.8
+        },
+        {
+          "week": 13,
+          "median": 105.36
+        }
+      ],
+      "teams": [
+        {
+          "rosterId": 3,
+          "personId": "868907495270322176",
+          "displayName": "LaMuertePeluda",
+          "teamName": "La Muerte Peluda",
+          "actual": {
+            "wins": 10,
+            "losses": 3,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 9,
+            "losses": 4,
+            "ties": 0
+          },
+          "pointsFor": 1586.38,
+          "combined": {
+            "wins": 19,
+            "losses": 7,
+            "ties": 0
+          },
+          "actualSeed": 1,
+          "combinedSeed": 1
+        },
+        {
+          "rosterId": 1,
+          "personId": "721922093368827904",
+          "displayName": "Buzzdilla",
+          "teamName": "Wet with Sweat",
+          "actual": {
+            "wins": 7,
+            "losses": 6,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 11,
+            "losses": 2,
+            "ties": 0
+          },
+          "pointsFor": 1691.42,
+          "combined": {
+            "wins": 18,
+            "losses": 8,
+            "ties": 0
+          },
+          "actualSeed": 4,
+          "combinedSeed": 2
+        },
+        {
+          "rosterId": 12,
+          "personId": "1128117893658513408",
+          "displayName": "ChuckBlazer",
+          "teamName": "The Chase Continues",
+          "actual": {
+            "wins": 7,
+            "losses": 6,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 9,
+            "losses": 4,
+            "ties": 0
+          },
+          "pointsFor": 1519.16,
+          "combined": {
+            "wins": 16,
+            "losses": 10,
+            "ties": 0
+          },
+          "actualSeed": 5,
+          "combinedSeed": 3
+        },
+        {
+          "rosterId": 10,
+          "personId": "721963492252385280",
+          "displayName": "wagner81",
+          "teamName": "Wagner’s Warriors",
+          "actual": {
+            "wins": 6,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 8,
+            "losses": 5,
+            "ties": 0
+          },
+          "pointsFor": 1536.04,
+          "combined": {
+            "wins": 14,
+            "losses": 12,
+            "ties": 0
+          },
+          "actualSeed": 7,
+          "combinedSeed": 4
+        },
+        {
+          "rosterId": 6,
+          "personId": "1255661919939874816",
+          "displayName": "jwilmil",
+          "teamName": "Prestige Worldwide",
+          "actual": {
+            "wins": 8,
+            "losses": 5,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 6,
+            "losses": 7,
+            "ties": 0
+          },
+          "pointsFor": 1507.32,
+          "combined": {
+            "wins": 14,
+            "losses": 12,
+            "ties": 0
+          },
+          "actualSeed": 2,
+          "combinedSeed": 5
+        },
+        {
+          "rosterId": 9,
+          "personId": "916802530590441472",
+          "displayName": "DucksofAFeather",
+          "teamName": "Puka n Rally",
+          "actual": {
+            "wins": 8,
+            "losses": 5,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 6,
+            "losses": 7,
+            "ties": 0
+          },
+          "pointsFor": 1457.82,
+          "combined": {
+            "wins": 14,
+            "losses": 12,
+            "ties": 0
+          },
+          "actualSeed": 3,
+          "combinedSeed": 6
+        },
+        {
+          "rosterId": 8,
+          "personId": "868334811373277184",
+          "displayName": "Izzy3608",
+          "teamName": "Mcbridesmaids",
+          "actual": {
+            "wins": 7,
+            "losses": 6,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 6,
+            "losses": 7,
+            "ties": 0
+          },
+          "pointsFor": 1444.04,
+          "combined": {
+            "wins": 13,
+            "losses": 13,
+            "ties": 0
+          },
+          "actualSeed": 6,
+          "combinedSeed": 7
+        },
+        {
+          "rosterId": 11,
+          "personId": "1026229879408320512",
+          "displayName": "MasMelas",
+          "teamName": "Good News Goofs",
+          "actual": {
+            "wins": 6,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 6,
+            "losses": 7,
+            "ties": 0
+          },
+          "pointsFor": 1466.36,
+          "combined": {
+            "wins": 12,
+            "losses": 14,
+            "ties": 0
+          },
+          "actualSeed": 8,
+          "combinedSeed": 8
+        },
+        {
+          "rosterId": 2,
+          "personId": "992254609848696832",
+          "displayName": "kayla12345",
+          "teamName": "Esposa de Muerte Peluda",
+          "actual": {
+            "wins": 6,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 5,
+            "losses": 8,
+            "ties": 0
+          },
+          "pointsFor": 1430.3,
+          "combined": {
+            "wins": 11,
+            "losses": 15,
+            "ties": 0
+          },
+          "actualSeed": 9,
+          "combinedSeed": 9
+        },
+        {
+          "rosterId": 7,
+          "personId": "699405229212377088",
+          "displayName": "SoySauceLife",
+          "teamName": "McConkey Kong",
+          "actual": {
+            "wins": 6,
+            "losses": 7,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 4,
+            "losses": 9,
+            "ties": 0
+          },
+          "pointsFor": 1349,
+          "combined": {
+            "wins": 10,
+            "losses": 16,
+            "ties": 0
+          },
+          "actualSeed": 10,
+          "combinedSeed": 10
+        },
+        {
+          "rosterId": 5,
+          "personId": "869290352429924352",
+          "displayName": "spena",
+          "teamName": "general ruckus",
+          "actual": {
+            "wins": 4,
+            "losses": 9,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 5,
+            "losses": 8,
+            "ties": 0
+          },
+          "pointsFor": 1460.18,
+          "combined": {
+            "wins": 9,
+            "losses": 17,
+            "ties": 0
+          },
+          "actualSeed": 11,
+          "combinedSeed": 11
+        },
+        {
+          "rosterId": 4,
+          "personId": "868708583389454336",
+          "displayName": "GeauxGibbs",
+          "teamName": "Captain Kamaraca",
+          "actual": {
+            "wins": 3,
+            "losses": 10,
+            "ties": 0
+          },
+          "vsMedian": {
+            "wins": 3,
+            "losses": 10,
+            "ties": 0
+          },
+          "pointsFor": 1270.12,
+          "combined": {
+            "wins": 6,
+            "losses": 20,
+            "ties": 0
+          },
+          "actualSeed": 12,
+          "combinedSeed": 12
+        }
+      ]
+    }
+  ]
 }
