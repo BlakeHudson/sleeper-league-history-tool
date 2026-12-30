@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:35:20.245Z",
+  "generatedAt": "2026-12-30T23:43:06.652Z",
   "sourceLeagueId": "1388349774029164544",
   "seasonsCovered": [
     "2022",
@@ -517,7 +517,7 @@
           "ties": 0,
           "pointsFor": 1817.64,
           "pointsAgainst": 1666.74,
-          "placement": null,
+          "placement": 6,
           "madePlayoffs": true,
           "isChampion": false,
           "streak": "1L"
@@ -556,7 +556,7 @@
         "ties": 0,
         "pointsFor": 1817.64,
         "pointsAgainst": 1666.74,
-        "placement": null,
+        "placement": 6,
         "madePlayoffs": true,
         "isChampion": false,
         "streak": "1L"
@@ -569,7 +569,7 @@
         "ties": 0,
         "pointsFor": 1817.64,
         "pointsAgainst": 1666.74,
-        "placement": null,
+        "placement": 6,
         "madePlayoffs": true,
         "isChampion": false,
         "streak": "1L"
@@ -807,7 +807,7 @@
           "ties": 0,
           "pointsFor": 1589.42,
           "pointsAgainst": 1585.64,
-          "placement": null,
+          "placement": 11,
           "madePlayoffs": false,
           "isChampion": false,
           "streak": "1L"
@@ -846,7 +846,7 @@
         "ties": 0,
         "pointsFor": 1589.42,
         "pointsAgainst": 1585.64,
-        "placement": null,
+        "placement": 11,
         "madePlayoffs": false,
         "isChampion": false,
         "streak": "1L"
@@ -859,7 +859,7 @@
         "ties": 0,
         "pointsFor": 1589.42,
         "pointsAgainst": 1585.64,
-        "placement": null,
+        "placement": 11,
         "madePlayoffs": false,
         "isChampion": false,
         "streak": "1L"
@@ -1185,7 +1185,7 @@
           "ties": 0,
           "pointsFor": 1551.02,
           "pointsAgainst": 1547.68,
-          "placement": null,
+          "placement": 5,
           "madePlayoffs": true,
           "isChampion": false,
           "streak": "1W"
@@ -1237,7 +1237,7 @@
         "ties": 0,
         "pointsFor": 1551.02,
         "pointsAgainst": 1547.68,
-        "placement": null,
+        "placement": 5,
         "madePlayoffs": true,
         "isChampion": false,
         "streak": "1W"
@@ -1312,7 +1312,7 @@
           "ties": 0,
           "pointsFor": 1594.82,
           "pointsAgainst": 1633.36,
-          "placement": null,
+          "placement": 12,
           "madePlayoffs": false,
           "isChampion": false,
           "streak": "1W"
@@ -1364,7 +1364,7 @@
         "ties": 0,
         "pointsFor": 1594.82,
         "pointsAgainst": 1633.36,
-        "placement": null,
+        "placement": 12,
         "madePlayoffs": false,
         "isChampion": false,
         "streak": "1W"
